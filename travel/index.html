@@ -1,0 +1,1230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore the world with WanderNest Travels. Custom and luxury travel packages for the Maldives, Paris, Switzerland, Japan, Dubai, and Bali. Book your next dream vacation.">
+    <meta name="keywords" content="Travel Agency, WanderNest, Luxury Tour, Holiday Packages, Flight Booking, Hotel Booking, Maldives, Paris, Switzerland, Japan">
+    <meta name="author" content="WanderNest Travels">
+    <title>WanderNest Travels | Explore the World, One Journey at a Time</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome 6 Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
+    
+    <!-- Animate On Scroll (AOS) CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS Styles -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- 1. Preloader Screen -->
+    <div id="preloader">
+        <div class="preloader-content">
+            <span class="preloader-logo">🌍</span>
+            <h3 class="display-font text-primary mb-3">WanderNest Travels</h3>
+            <div class="preloader-spinner"></div>
+        </div>
+    </div>
+
+    <!-- 2. Sticky Glassmorphic Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand text-white" href="#home">
+                🌍 WanderNest<span>.</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="toggler-icon">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link text-white active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#destinations">Destinations</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#packages">Packages</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#gallery">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#reviews">Reviews</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#faq">FAQ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#contact">Contact</a>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn btn-premium btn-green-fill text-white shadow-sm" href="#booking">Book Now</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 3. Hero Section -->
+    <section id="home" class="hero-section">
+        <!-- Floating cloud visuals -->
+        <div class="floating-clouds"></div>
+        <div class="floating-clouds-2"></div>
+        
+        <div class="container hero-content text-start position-relative z-3">
+            <div class="row align-items-center">
+                <div class="col-lg-8" data-aos="fade-up" data-aos-duration="1200">
+                    <span class="badge bg-white text-primary px-3 py-2 rounded-pill mb-3 fw-500 shadow-sm">
+                        ✨ Premium Travel Agency
+                    </span>
+                    <h1>Discover Your <br>Next Adventure</h1>
+                    <p class="lead">
+                        "From tropical beaches to snowy mountains, we create unforgettable travel experiences tailored just for you."
+                    </p>
+                    <div class="d-flex flex-wrap gap-3 mt-4">
+                        <a href="#packages" class="btn btn-premium btn-orange-fill">Explore Packages</a>
+                        <a href="#booking" class="btn btn-premium btn-outline-white">Book Your Trip</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Floating Search Bar (Interactive UI Only) -->
+    <div class="container search-container">
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <form id="hero-search-form" class="glass-effect search-bar-glass">
+                    <div class="row align-items-center g-3">
+                        <div class="col-md-4">
+                            <div class="search-field">
+                                <label for="search-destination">Where to?</label>
+                                <i class="fa-solid fa-map-location-dot"></i>
+                                <input type="text" id="search-destination" placeholder="Enter destination (e.g., Paris)...">
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="search-field">
+                                <label for="search-date">Travel Date</label>
+                                <i class="fa-regular fa-calendar-days"></i>
+                                <input type="date" id="search-date">
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="search-field">
+                                <label for="search-guests">Travelers</label>
+                                <i class="fa-solid fa-user-group"></i>
+                                <select id="search-guests">
+                                    <option value="1">1 Traveler</option>
+                                    <option value="2" selected>2 Travelers</option>
+                                    <option value="3">3 Travelers</option>
+                                    <option value="4">4 Travelers</option>
+                                    <option value="5">5+ Travelers</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="col-md-2">
+                            <button type="submit" class="btn btn-premium btn-primary-fill w-100 py-3">
+                                <i class="fa-solid fa-magnifying-glass me-2"></i>Search
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- 5. About Us Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6" data-aos="fade-right" data-aos-duration="1000">
+                    <div class="about-img-box">
+                        <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=800&q=80" alt="Travelers enjoying a beautiful road trip scenery" class="about-img-main img-fluid">
+                        <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80" alt="Traveler looking at map details on high peak" class="about-img-secondary img-fluid">
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left" data-aos-duration="1000">
+                    <div class="section-header text-start mb-4">
+                        <span class="subtitle">About WanderNest</span>
+                        <h2 class="title text-primary">Crafting Unforgettable Journeys</h2>
+                    </div>
+                    <p class="text-muted">
+                        At WanderNest Travels, we believe travel is not just about visiting new places, but about creating lifelong memories. Since our inception, we have curated bespoke vacations that inspire, excite, and refresh your mind and spirit.
+                    </p>
+                    
+                    <div class="row my-4">
+                        <div class="col-md-6 mb-3 mb-md-0">
+                            <div class="p-3 border-start border-primary border-4 bg-light rounded-end">
+                                <h6 class="fw-bold text-primary"><i class="fa-solid fa-bullseye me-2"></i>Our Mission</h6>
+                                <p class="small text-muted mb-0">To connect people to their dream destinations through highly-curated, seamless, and eco-friendly travel itineraries.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="p-3 border-start border-accent border-4 bg-light rounded-end">
+                                <h6 class="fw-bold text-accent"><i class="fa-solid fa-eye me-2"></i>Our Vision</h6>
+                                <p class="small text-muted mb-0">To become the world's most trusted premium travel portal, known for quality service, customer satisfaction, and safe bookings.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h5 class="fw-bold mb-3">Why Choose WanderNest?</h5>
+                    <div class="about-features">
+                        <div class="about-feature-item">
+                            <div class="icon"><i class="fa-solid fa-globe"></i></div>
+                            <div>
+                                <h5>Global Destination Reach</h5>
+                                <p>We cover over 150+ breathtaking destinations across 7 continents with local guide support.</p>
+                            </div>
+                        </div>
+                        <div class="about-feature-item">
+                            <div class="icon"><i class="fa-solid fa-shield-halved"></i></div>
+                            <div>
+                                <h5>100% Secure Bookings</h5>
+                                <p>Encrypted payment gateways, instant flight voucher generation, and robust refund policies.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Popular Destinations Section -->
+    <section id="destinations" class="destinations-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Top Places To Visit</span>
+                <h2 class="title">Popular Destinations</h2>
+            </div>
+
+            <!-- Real-time Filter No Results Notification -->
+            <div id="no-destinations-msg" class="text-center d-none py-5" data-aos="fade-up">
+                <i class="fa-solid fa-triangle-exclamation text-accent display-1 mb-4"></i>
+                <h3>No Matching Destinations Found</h3>
+                <p class="text-muted">We couldn't find any trips matching your search criteria. Try looking for "beach", "mountain", or "culture".</p>
+                <button type="button" class="btn btn-premium btn-primary-fill mt-3" onclick="document.getElementById('search-destination').value=''; document.getElementById('hero-search-form').dispatchEvent(new Event('submit'));">
+                    View All Destinations
+                </button>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+                <!-- Card 1: Maldives -->
+                <div class="col-lg-4 col-md-6 destination-card-item" data-destination="Maldives" data-tags="beach tropical relax island luxury ocean" data-aos="fade-up" data-aos-delay="100">
+                    <div class="destination-card">
+                        <div class="destination-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=800&q=80" alt="Beautiful turquoise beach resort in Maldives">
+                            <span class="destination-badge">🏝 Maldives</span>
+                            <span class="destination-rating"><i class="fa-solid fa-star me-1"></i>4.9</span>
+                        </div>
+                        <div class="destination-body">
+                            <span class="duration"><i class="fa-regular fa-clock me-2"></i>5 Days / 4 Nights</span>
+                            <h4 class="title">Pristine Maldives</h4>
+                            <p class="text-muted small">Relax in luxury overwater bungalows, snorkel in azure waters, and enjoy spectacular sunsets.</p>
+                            <div class="destination-price-box">
+                                <div>
+                                    <span class="price-label">Starting from</span>
+                                    <span class="price">₹99,999</span>
+                                </div>
+                                <a href="#booking" class="btn btn-premium btn-primary-fill py-2 px-3 btn-sm">Explore</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: Paris -->
+                <div class="col-lg-4 col-md-6 destination-card-item" data-destination="Paris" data-tags="city europe culture romance eiffel art shopping" data-aos="fade-up" data-aos-delay="200">
+                    <div class="destination-card">
+                        <div class="destination-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=80" alt="Eiffel Tower during dusk in Paris">
+                            <span class="destination-badge">🗼 Paris</span>
+                            <span class="destination-rating"><i class="fa-solid fa-star me-1"></i>4.8</span>
+                        </div>
+                        <div class="destination-body">
+                            <span class="duration"><i class="fa-regular fa-clock me-2"></i>6 Days / 5 Nights</span>
+                            <h4 class="title">Romantic Paris</h4>
+                            <p class="text-muted small">Walk down Champs-Élysées, admire historic art at Louvre, and marvel at the majestic Eiffel Tower.</p>
+                            <div class="destination-price-box">
+                                <div>
+                                    <span class="price-label">Starting from</span>
+                                    <span class="price">₹79,999</span>
+                                </div>
+                                <a href="#booking" class="btn btn-premium btn-primary-fill py-2 px-3 btn-sm">Explore</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3: Switzerland -->
+                <div class="col-lg-4 col-md-6 destination-card-item" data-destination="Switzerland" data-tags="mountain snow nature scenic alps landscape cold" data-aos="fade-up" data-aos-delay="300">
+                    <div class="destination-card">
+                        <div class="destination-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=80" alt="Beautiful lake in Switzerland with snowy mountain backdrop">
+                            <span class="destination-badge">🏔 Switzerland</span>
+                            <span class="destination-rating"><i class="fa-solid fa-star me-1"></i>4.9</span>
+                        </div>
+                        <div class="destination-body">
+                            <span class="duration"><i class="fa-regular fa-clock me-2"></i>7 Days / 6 Nights</span>
+                            <h4 class="title">Alpine Switzerland</h4>
+                            <p class="text-muted small">Experience snow-capped peaks, scenic train rides, and charming Swiss chalets in Interlaken.</p>
+                            <div class="destination-price-box">
+                                <div>
+                                    <span class="price-label">Starting from</span>
+                                    <span class="price">₹89,999</span>
+                                </div>
+                                <a href="#booking" class="btn btn-premium btn-primary-fill py-2 px-3 btn-sm">Explore</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4: Japan -->
+                <div class="col-lg-4 col-md-6 destination-card-item" data-destination="Japan" data-tags="culture temple shrine cherry blossom tokyo kyoto asia" data-aos="fade-up" data-aos-delay="400">
+                    <div class="destination-card">
+                        <div class="destination-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=800&q=80" alt="Japanese pagoda with cherry blossom trees and Mt Fuji">
+                            <span class="destination-badge">🗾 Japan</span>
+                            <span class="destination-rating"><i class="fa-solid fa-star me-1"></i>4.8</span>
+                        </div>
+                        <div class="destination-body">
+                            <span class="duration"><i class="fa-regular fa-clock me-2"></i>8 Days / 7 Nights</span>
+                            <h4 class="title">Mystic Japan</h4>
+                            <p class="text-muted small">Explore futuristic Tokyo, traverse ancient temples in Kyoto, and behold the scenic Mount Fuji views.</p>
+                            <div class="destination-price-box">
+                                <div>
+                                    <span class="price-label">Starting from</span>
+                                    <span class="price">₹69,999</span>
+                                </div>
+                                <a href="#booking" class="btn btn-premium btn-primary-fill py-2 px-3 btn-sm">Explore</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5: Dubai -->
+                <div class="col-lg-4 col-md-6 destination-card-item" data-destination="Dubai" data-tags="desert luxury shopping modern skyscraper skyscraper middle east" data-aos="fade-up" data-aos-delay="500">
+                    <div class="destination-card">
+                        <div class="destination-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=80" alt="Skyscrapers and highway in Dubai">
+                            <span class="destination-badge">🏜 Dubai</span>
+                            <span class="destination-rating"><i class="fa-solid fa-star me-1"></i>4.7</span>
+                        </div>
+                        <div class="destination-body">
+                            <span class="duration"><i class="fa-regular fa-clock me-2"></i>5 Days / 4 Nights</span>
+                            <h4 class="title">Glamorous Dubai</h4>
+                            <p class="text-muted small">Witness Burj Khalifa heights, indulge in desert dune bashing, and shop at grand luxury malls.</p>
+                            <div class="destination-price-box">
+                                <div>
+                                    <span class="price-label">Starting from</span>
+                                    <span class="price">₹59,999</span>
+                                </div>
+                                <a href="#booking" class="btn btn-premium btn-primary-fill py-2 px-3 btn-sm">Explore</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6: Bali -->
+                <div class="col-lg-4 col-md-6 destination-card-item" data-destination="Bali" data-tags="beach culture temple nature tropical relax asia" data-aos="fade-up" data-aos-delay="600">
+                    <div class="destination-card">
+                        <div class="destination-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=80" alt="Beautiful sea view resort with palms in Bali">
+                            <span class="destination-badge">🏛 Bali</span>
+                            <span class="destination-rating"><i class="fa-solid fa-star me-1"></i>4.7</span>
+                        </div>
+                        <div class="destination-body">
+                            <span class="duration"><i class="fa-regular fa-clock me-2"></i>6 Days / 5 Nights</span>
+                            <h4 class="title">Tropical Bali</h4>
+                            <p class="text-muted small">Visit historic sea temples, walk through green rice terraces, and enjoy serene beaches.</p>
+                            <div class="destination-price-box">
+                                <div>
+                                    <span class="price-label">Starting from</span>
+                                    <span class="price">₹39,999</span>
+                                </div>
+                                <a href="#booking" class="btn btn-premium btn-primary-fill py-2 px-3 btn-sm">Explore</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Tour Packages Section -->
+    <section id="packages" class="packages-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Curated Pricing Plans</span>
+                <h2 class="title">Tour Packages</h2>
+            </div>
+            <div class="row g-4 align-items-stretch justify-content-center">
+                <!-- Package 1: Budget -->
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-right" data-aos-duration="1000">
+                    <div class="package-card">
+                        <div class="package-header">
+                            <h3 class="package-name">Budget Package</h3>
+                            <span class="package-subtitle">Affordable Adventures</span>
+                        </div>
+                        <div class="package-price">
+                            <span class="currency">₹</span>
+                            <span class="amount">19,999</span>
+                            <span class="duration">3 Days / 2 Nights</span>
+                        </div>
+                        <ul class="package-features">
+                            <li><i class="fa-solid fa-circle-check"></i> Cozy Standard Hotel</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Daily Breakfast Included</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Major Sightseeing Tours</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Shared City Transfers</li>
+                            <li class="text-muted"><i class="fa-solid fa-circle-xmark text-danger me-2"></i> Flights Excluded</li>
+                            <li class="text-muted"><i class="fa-solid fa-circle-xmark text-danger me-2"></i> Private Guide Excluded</li>
+                        </ul>
+                        <div class="mt-auto">
+                            <a href="#booking" class="btn btn-premium btn-primary-fill w-100">Select Package</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package 2: Deluxe -->
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-duration="1000">
+                    <div class="package-card">
+                        <div class="package-header">
+                            <h3 class="package-name">Deluxe Package</h3>
+                            <span class="package-subtitle">Perfect Family Getaway</span>
+                        </div>
+                        <div class="package-price">
+                            <span class="currency">₹</span>
+                            <span class="amount">49,999</span>
+                            <span class="duration">5 Days / 4 Nights</span>
+                        </div>
+                        <ul class="package-features">
+                            <li><i class="fa-solid fa-circle-check"></i> Premium 4-Star Hotel</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Breakfast & Dinner Included</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Private Airport Pickup & Drop</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Professional Guided Tour</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Entry Tickets for Monuments</li>
+                            <li class="text-muted"><i class="fa-solid fa-circle-xmark text-danger me-2"></i> Flight Ticket Option</li>
+                        </ul>
+                        <div class="mt-auto">
+                            <a href="#booking" class="btn btn-premium btn-primary-fill w-100">Select Package</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package 3: Luxury (Highlighted) -->
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-left" data-aos-duration="1000">
+                    <div class="package-card featured">
+                        <div class="package-header">
+                            <h3 class="package-name">Luxury Package</h3>
+                            <span class="package-subtitle">Ultimate Luxury Escape</span>
+                        </div>
+                        <div class="package-price">
+                            <span class="currency">₹</span>
+                            <span class="amount">99,999</span>
+                            <span class="duration">7 Days / 6 Nights</span>
+                        </div>
+                        <ul class="package-features">
+                            <li><i class="fa-solid fa-circle-check"></i> Premium 5-Star Resort</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Return Economy Flights Included</li>
+                            <li><i class="fa-solid fa-circle-check"></i> All-Inclusive Premium Dining</li>
+                            <li><i class="fa-solid fa-circle-check"></i> 24/7 Private Professional Guide</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Luxury Private Yacht Cruise</li>
+                            <li><i class="fa-solid fa-circle-check"></i> VIP Fast-track Airport Handling</li>
+                        </ul>
+                        <div class="mt-auto">
+                            <a href="#booking" class="btn btn-premium btn-orange-fill w-100">Select Package</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Why Choose Us Section -->
+    <section id="why-us" class="why-us-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Our Promises</span>
+                <h2 class="title">Why Choose Us</h2>
+            </div>
+            <div class="row g-4">
+                <!-- Card 1: Best Price Guarantee -->
+                <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="why-card">
+                        <div class="why-icon"><i class="fa-solid fa-tags"></i></div>
+                        <h4 class="why-title">Best Price Guarantee</h4>
+                        <p class="why-desc">We offer budget-friendly options alongside luxury tours. Spot a lower rate? We'll gladly match it.</p>
+                    </div>
+                </div>
+
+                <!-- Card 2: Experienced Travel Guides -->
+                <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="why-card">
+                        <div class="why-icon"><i class="fa-solid fa-compass"></i></div>
+                        <h4 class="why-title">Experienced Travel Guides</h4>
+                        <p class="why-desc">Our certified local guides know the rich secrets of every historic street and hidden natural trail.</p>
+                    </div>
+                </div>
+
+                <!-- Card 3: 24/7 Customer Support -->
+                <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="why-card">
+                        <div class="why-icon"><i class="fa-solid fa-headset"></i></div>
+                        <h4 class="why-title">24/7 Customer Support</h4>
+                        <p class="why-desc">No matter your timezone, our dedicated travel care desks are awake to assist your dynamic queries.</p>
+                    </div>
+                </div>
+
+                <!-- Card 4: Safe & Secure Booking -->
+                <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="why-card">
+                        <div class="why-icon"><i class="fa-solid fa-shield-circle-check"></i></div>
+                        <h4 class="why-title">Safe & Secure Booking</h4>
+                        <p class="why-desc">Your card details and documents are safe. We use high-grade modern end-to-end security protocols.</p>
+                    </div>
+                </div>
+
+                <!-- Card 5: Customized Tour Plans -->
+                <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="why-card">
+                        <div class="why-icon"><i class="fa-solid fa-sliders"></i></div>
+                        <h4 class="why-title">Customized Tour Plans</h4>
+                        <p class="why-desc">Tailor every stop. Want extra nights or specific meals? We mold itineraries exactly around you.</p>
+                    </div>
+                </div>
+
+                <!-- Card 6: Trusted by Thousands -->
+                <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="600">
+                    <div class="why-card">
+                        <div class="why-icon"><i class="fa-solid fa-thumbs-up"></i></div>
+                        <h4 class="why-title">Trusted by Thousands</h4>
+                        <p class="why-desc">Over 20,000+ wanderlusts have flown and cruised with us, leaving glowing five-star reviews.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">What We Offer</span>
+                <h2 class="title">Our Services</h2>
+            </div>
+            <div class="row g-4">
+                <!-- Service 1: Flight Booking -->
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa-solid fa-plane"></i></div>
+                        <h4 class="service-title">Flight Booking</h4>
+                        <p class="service-desc">Direct deals with major global airlines to fetch the lowest airfares for economy and business class.</p>
+                    </div>
+                </div>
+
+                <!-- Service 2: Hotel Reservation -->
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa-solid fa-hotel"></i></div>
+                        <h4 class="service-title">Hotel Reservation</h4>
+                        <p class="service-desc">Partnered with 10,000+ luxury resorts, budget homestays, and boutique hotels worldwide.</p>
+                    </div>
+                </div>
+
+                <!-- Service 3: Airport Pickup -->
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa-solid fa-car-side"></i></div>
+                        <h4 class="service-title">Airport Pickup</h4>
+                        <p class="service-desc">Enjoy hassle-free transit with private luxury chauffeurs waiting for you directly inside arrivals.</p>
+                    </div>
+                </div>
+
+                <!-- Service 4: Visa Assistance -->
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa-solid fa-passport"></i></div>
+                        <h4 class="service-title">Visa Assistance</h4>
+                        <p class="service-desc">Speedy filing and interview preparation for USA, Schengen, UK, UAE, and Asian visas.</p>
+                    </div>
+                </div>
+
+                <!-- Service 5: Cruise Booking -->
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="500">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa-solid fa-ship"></i></div>
+                        <h4 class="service-title">Cruise Booking</h4>
+                        <p class="service-desc">Sail the azure oceans on premium cruise ships featuring theatrical stages, pools, and gourmet food.</p>
+                    </div>
+                </div>
+
+                <!-- Service 6: Holiday Packages -->
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="600">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa-solid fa-gifts"></i></div>
+                        <h4 class="service-title">Holiday Packages</h4>
+                        <p class="service-desc">Ready-made themed trips for honeymoons, structural educational retreats, and family bonding.</p>
+                    </div>
+                </div>
+
+                <!-- Service 7: Car Rental -->
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="700">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa-solid fa-car"></i></div>
+                        <h4 class="service-title">Car Rental</h4>
+                        <p class="service-desc">Drive around at your own leisure with self-drive SUVs or convertibles in international spots.</p>
+                    </div>
+                </div>
+
+                <!-- Service 8: Adventure Tours -->
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="800">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa-solid fa-mountain-sun"></i></div>
+                        <h4 class="service-title">Adventure Tours</h4>
+                        <p class="service-desc">Get your adrenaline rushing with skydiving, deep scuba diving, paragliding, and ice hiking.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. Statistics Counter Section -->
+    <section id="statistics" class="stats-section">
+        <div class="container position-relative z-3">
+            <div class="row g-4 text-center">
+                <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="stat-item">
+                        <div class="stat-number"><span class="counter-val" data-target="20000">0</span>+</div>
+                        <div class="stat-title">Happy Travelers</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="stat-item">
+                        <div class="stat-number"><span class="counter-val" data-target="150">0</span>+</div>
+                        <div class="stat-title">Destinations</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="stat-item">
+                        <div class="stat-number"><span class="counter-val" data-target="500">0</span>+</div>
+                        <div class="stat-title">Tour Packages</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="stat-item">
+                        <div class="stat-number"><span class="counter-val" data-target="12">0</span>+</div>
+                        <div class="stat-title">Years Experience</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Visual Diaries</span>
+                <h2 class="title">Our Travel Gallery</h2>
+            </div>
+
+            <div class="gallery-filter-menu" data-aos="fade-up">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="beaches">Beaches</button>
+                <button class="filter-btn" data-filter="mountains">Mountains</button>
+                <button class="filter-btn" data-filter="cities">Cities</button>
+                <button class="filter-btn" data-filter="cruises">Cruises</button>
+                <button class="filter-btn" data-filter="adventure">Adventure</button>
+                <button class="filter-btn" data-filter="wildlife">Wildlife</button>
+            </div>
+
+            <div class="gallery-grid row g-0" data-aos="fade-up" data-aos-duration="1000">
+                <!-- Beaches -->
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="beaches">
+                    <div class="gallery-img-box">
+                        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80" alt="Beautiful exotic beach with palms and blue waves">
+                        <div class="gallery-overlay">
+                            <h4>Sunset Beach</h4>
+                            <p>Beaches</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mountains -->
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="mountains">
+                    <div class="gallery-img-box">
+                        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=600&q=80" alt="Green mountain peak under bright sun">
+                        <div class="gallery-overlay">
+                            <h4>Majestic Peak</h4>
+                            <p>Mountains</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cities -->
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="cities">
+                    <div class="gallery-img-box">
+                        <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=600&q=80" alt="Downtown city architecture skyscrapers at night">
+                        <div class="gallery-overlay">
+                            <h4>Urban Lights</h4>
+                            <p>Cities</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cruises -->
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="cruises">
+                    <div class="gallery-img-box">
+                        <img src="https://images.unsplash.com/photo-1548574505-5e239809ee19?auto=format&fit=crop&w=600&q=80" alt="Large luxury cruise ship sailing over deep blue ocean">
+                        <div class="gallery-overlay">
+                            <h4>Ocean Voyager</h4>
+                            <p>Cruises</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Adventure -->
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="adventure">
+                    <div class="gallery-img-box">
+                        <img src="https://images.unsplash.com/photo-1533240332313-0db49b439ad3?auto=format&fit=crop&w=600&q=80" alt="Hiker standing on high cliff edge looking over clouds">
+                        <div class="gallery-overlay">
+                            <h4>Sky Hiking</h4>
+                            <p>Adventure</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Wildlife -->
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="wildlife">
+                    <div class="gallery-img-box">
+                        <img src="https://images.unsplash.com/photo-1547721064-da6cfb341d50?auto=format&fit=crop&w=600&q=80" alt="Majestic tiger sitting in the grass looking alert">
+                        <div class="gallery-overlay">
+                            <h4>Royal Tiger</h4>
+                            <p>Wildlife</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 12. Testimonials Section -->
+    <section id="reviews" class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Client Experiences</span>
+                <h2 class="title">Reviews & Stories</h2>
+            </div>
+            
+            <div class="row justify-content-center">
+                <div class="col-lg-8" data-aos="zoom-in" data-aos-duration="1000">
+                    <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            <!-- Review 1 -->
+                            <div class="carousel-item active">
+                                <div class="testimonial-card">
+                                    <div class="testimonial-stars">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <p class="testimonial-text">
+                                        "The best vacation experience ever! The overwater bungalows booking in Maldives was smooth. Chauffeur was waiting right at arrival and everything was flawlessly premium."
+                                    </p>
+                                    <div class="testimonial-user">
+                                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80" alt="Aarav Sharma portrait client review">
+                                        <div>
+                                            <h5>Aarav Sharma</h5>
+                                            <span>Corporate Director</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Review 2 -->
+                            <div class="carousel-item">
+                                <div class="testimonial-card">
+                                    <div class="testimonial-stars">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <p class="testimonial-text">
+                                        "Professional service and affordable packages. Our Swiss trip had wonderful guides, clean standard accommodations, and we got our Visas sorted in a week!"
+                                    </p>
+                                    <div class="testimonial-user">
+                                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80" alt="Priya Patel portrait client review">
+                                        <div>
+                                            <h5>Priya Patel</h5>
+                                            <span>Senior UI Designer</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Review 3 -->
+                            <div class="carousel-item">
+                                <div class="testimonial-card">
+                                    <div class="testimonial-stars">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <p class="testimonial-text">
+                                        "Everything was perfectly planned. We customized our travel nodes through Bali, combining hiking, temples, and beaches. The guide was incredibly polite."
+                                    </p>
+                                    <div class="testimonial-user">
+                                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&q=80" alt="Rohan Verma portrait client review">
+                                        <div>
+                                            <h5>Rohan Verma</h5>
+                                            <span>Entrepreneur</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Indicators -->
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                            <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                            <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 13. Book Your Trip Section -->
+    <section id="booking" class="booking-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10 col-xl-9">
+                    <div class="booking-form-box glass-effect" data-aos="fade-up" data-aos-duration="1000">
+                        
+                        <!-- Form Structure -->
+                        <form id="booking-form">
+                            <div class="text-center mb-5">
+                                <h3 class="display-font">Book Your Trip</h3>
+                                <p class="text-muted">Fill out the detailed booking sheet below, and our tour advisor will contact you within 2 hours.</p>
+                            </div>
+                            
+                            <div class="row">
+                                <!-- Full Name -->
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="book-name">Full Name</label>
+                                        <div class="form-icon-wrap">
+                                            <i class="fa-regular fa-user"></i>
+                                            <input type="text" id="book-name" class="form-control" placeholder="E.g., Suyash Sharma">
+                                            <div class="invalid-feedback"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Phone Number -->
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="book-phone">Phone Number</label>
+                                        <div class="form-icon-wrap">
+                                            <i class="fa-solid fa-phone"></i>
+                                            <input type="tel" id="book-phone" class="form-control" placeholder="10-digit mobile number">
+                                            <div class="invalid-feedback"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Email Address -->
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="book-email">Email Address</label>
+                                        <div class="form-icon-wrap">
+                                            <i class="fa-regular fa-envelope"></i>
+                                            <input type="email" id="book-email" class="form-control" placeholder="E.g., client@email.com">
+                                            <div class="invalid-feedback"></div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Destination Select -->
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="book-destination">Choose Destination</label>
+                                        <div class="form-icon-wrap">
+                                            <i class="fa-solid fa-location-dot"></i>
+                                            <select id="book-destination" class="form-select">
+                                                <option value="" disabled selected>Select destination</option>
+                                                <option value="maldives">Maldives (🏝)</option>
+                                                <option value="paris">Paris (🗼)</option>
+                                                <option value="switzerland">Switzerland (🏔)</option>
+                                                <option value="japan">Japan (🗾)</option>
+                                                <option value="dubai">Dubai (🏜)</option>
+                                                <option value="bali">Bali (🏛)</option>
+                                            </select>
+                                            <div class="invalid-feedback"></div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Package Select -->
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="book-package">Choose Package</label>
+                                        <div class="form-icon-wrap">
+                                            <i class="fa-solid fa-box-open"></i>
+                                            <select id="book-package" class="form-select">
+                                                <option value="" disabled selected>Select package tier</option>
+                                                <option value="budget">Budget Package (₹19,999)</option>
+                                                <option value="deluxe">Deluxe Package (₹49,999)</option>
+                                                <option value="luxury">Luxury Package (₹99,999)</option>
+                                            </select>
+                                            <div class="invalid-feedback"></div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Travel Date -->
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="book-date">Travel Date</label>
+                                        <div class="form-icon-wrap">
+                                            <i class="fa-regular fa-calendar"></i>
+                                            <input type="date" id="book-date" class="form-control">
+                                            <div class="invalid-feedback"></div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Number of Travelers -->
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="book-travelers">Number of Travelers</label>
+                                        <div class="form-icon-wrap">
+                                            <i class="fa-solid fa-user-check"></i>
+                                            <input type="number" id="book-travelers" class="form-control" min="1" value="1">
+                                            <div class="invalid-feedback"></div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Special Requests -->
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="book-requests">Special Requests (Optional)</label>
+                                        <div class="form-icon-wrap">
+                                            <i class="fa-regular fa-comment-dots"></i>
+                                            <input type="text" id="book-requests" class="form-control" placeholder="E.g., Vegetarian meals, Wheelchair assistance">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="text-center mt-4">
+                                <button type="submit" class="btn btn-premium btn-green-fill px-5 py-3 fs-5 shadow">
+                                    Confirm and Book Trip <i class="fa-solid fa-arrow-right-long ms-2"></i>
+                                </button>
+                            </div>
+                        </form>
+
+                        <!-- Successful Booking message container (hidden by default) -->
+                        <div id="booking-success">
+                            <i class="fa-solid fa-circle-check success-icon"></i>
+                            <h3 class="display-font text-primary fw-bold mb-3">Booking Confirmed!</h3>
+                            <p class="lead mb-4">Thank you for booking with WanderNest Travels. We've locked in your choices!</p>
+                            
+                            <div class="row justify-content-center mb-4 text-start">
+                                <div class="col-md-8 col-lg-6">
+                                    <div class="p-3 bg-white border rounded shadow-sm">
+                                        <ul class="list-unstyled mb-0">
+                                            <li class="mb-2"><strong>Destination:</strong> <span id="success-dest"></span></li>
+                                            <li class="mb-2"><strong>Package Tier:</strong> <span id="success-package"></span></li>
+                                            <li class="mb-2"><strong>Travel Date:</strong> <span id="success-date"></span></li>
+                                            <li><strong>Total Travelers:</strong> <span id="success-travelers"></span></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <p class="text-muted">A verification ticket code has been queued and sent to your email. Our travel counselor will reach out via mobile shortly.</p>
+                            <button type="button" class="btn btn-premium btn-primary-fill mt-3" onclick="location.reload();">
+                                Book Another Trip
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 14. FAQ Section -->
+    <section id="faq" class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Got Questions?</span>
+                <h2 class="title">Frequently Asked Questions</h2>
+            </div>
+            
+            <div class="row justify-content-center">
+                <div class="col-lg-8" data-aos="fade-up" data-aos-duration="1000">
+                    <div class="accordion faq-accordion" id="faqAccordion">
+                        
+                        <!-- FAQ 1 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                    How do I book?
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Booking is simple. Select your destination, date, and traveler count in the hero search form to check options, or fill out the booking form in the **Book Your Trip** section. Once submitted, our counselor will contact you to finalize flights and payments.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- FAQ 2 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingTwo">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                    Can I cancel my booking?
+                                </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Yes, cancellations are allowed. For a full refund, please cancel at least 15 days before your scheduled travel date. Cancelations within 7-14 days are subject to a 20% processing fee. No refunds can be initiated under 7 days of departure.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- FAQ 3 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingThree">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                    Are flights included?
+                                </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Flights are fully included in our **Luxury Package**. For the Budget and Deluxe packages, flight bookings are optional and can be added separately through our executive consultation at direct airline discount rates.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 4 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingFour">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                                    Do you arrange visas?
+                                </button>
+                            </h2>
+                            <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Yes, we provide end-to-end Visa Assistance (consultation, form filling, slot booking, and mock interviews) for all major destinations. Visa services are complimentary for Deluxe and Luxury package ticket holders.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 5 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingFive">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                                    Can I customize my package?
+                                </button>
+                            </h2>
+                            <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Absolutely! WanderNest is famous for tailor-made customization. You can choose to extend hotel stays, request gourmet meals, upgrade flight tiers, or swap adventure activities. Simply note it in the booking form!
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 15. Contact & Maps Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Location & Details</span>
+                <h2 class="title">Contact Us</h2>
+            </div>
+            
+            <div class="row g-4">
+                <!-- Info details -->
+                <div class="col-lg-5" data-aos="fade-right" data-aos-duration="1000">
+                    <div class="contact-info-box">
+                        <h4 class="contact-info-title">Get in Touch</h4>
+                        <p class="text-muted mb-4">Have questions about packages or customizations? Stop by our corporate office or dial our line directly.</p>
+                        
+                        <ul class="contact-details-list">
+                            <!-- Address -->
+                            <li class="contact-detail-item">
+                                <div class="icon"><i class="fa-solid fa-map-pin"></i></div>
+                                <div>
+                                    <h6>Corporate Head Office</h6>
+                                    <p>12th Floor, Skyline Towers, Connaught Place, New Delhi - 110001, India</p>
+                                </div>
+                            </li>
+                            <!-- Phone -->
+                            <li class="contact-detail-item">
+                                <div class="icon"><i class="fa-solid fa-phone-volume"></i></div>
+                                <div>
+                                    <h6>Phone & Hotline</h6>
+                                    <p>+91 (11) 4567-8900<br>+91 98765-43210 (Toll-Free Support)</p>
+                                </div>
+                            </li>
+                            <!-- Email -->
+                            <li class="contact-detail-item">
+                                <div class="icon"><i class="fa-regular fa-envelope-open"></i></div>
+                                <div>
+                                    <h6>Email Address</h6>
+                                    <p>support@wandernesttravels.com<br>bookings@wandernesttravels.com</p>
+                                </div>
+                            </li>
+                            <!-- Office Hours -->
+                            <li class="contact-detail-item">
+                                <div class="icon"><i class="fa-regular fa-clock"></i></div>
+                                <div>
+                                    <h6>Office Working Hours</h6>
+                                    <p>Mon - Sat: 09:30 AM - 07:00 PM<br>Sunday: Closed (Online support 24/7)</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Google Maps Frame -->
+                <div class="col-lg-7" data-aos="fade-left" data-aos-duration="1000">
+                    <div class="map-wrapper">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3501.9961608670845!2d77.22019441508246!3d28.629891082419515!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd37e61e0bb5%3A0x6b44a49646b5a0b7!2sConnaught%20Place%2C%20New%20Delhi%2C%20Delhi%20110001!5e0!3m2!1sen!2sin!4v1625064560731!5m2!1sen!2sin" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 16. Floating WhatsApp Button & Back-to-Top -->
+    <a href="https://wa.me/919876543210?text=Hi%2C%20I%20am%20interested%20in%20booking%20a%20package%20with%20WanderNest%20Travels." target="_blank" class="whatsapp-float shadow" aria-label="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+    
+    <button id="back-to-top" class="shadow" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- 17. Footer Section -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Branding -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-widget">
+                        <div class="footer-logo">🌍 WanderNest<span>.</span></div>
+                        <p class="mb-4">"Explore the World, One Journey at a Time." We create premium travel solutions designed to provide absolute luxury, comfort, and memories that last forever.</p>
+                        <div class="footer-socials">
+                            <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="https://facebook.com" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="https://youtube.com" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick links -->
+                <div class="col-lg-2 col-md-6">
+                    <div class="footer-widget">
+                        <h4>Quick Links</h4>
+                        <ul class="footer-links">
+                            <li><a href="#home"><i class="fa-solid fa-chevron-right"></i>Home</a></li>
+                            <li><a href="#about"><i class="fa-solid fa-chevron-right"></i>About Us</a></li>
+                            <li><a href="#destinations"><i class="fa-solid fa-chevron-right"></i>Destinations</a></li>
+                            <li><a href="#packages"><i class="fa-solid fa-chevron-right"></i>Packages</a></li>
+                            <li><a href="#services"><i class="fa-solid fa-chevron-right"></i>Services</a></li>
+                            <li><a href="#gallery"><i class="fa-solid fa-chevron-right"></i>Gallery</a></li>
+                            <li><a href="#reviews"><i class="fa-solid fa-chevron-right"></i>Reviews</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Popular destinations -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-widget">
+                        <h4>Destinations</h4>
+                        <ul class="footer-links">
+                            <li><a href="#destinations"><i class="fa-solid fa-chevron-right"></i>Maldives (🏝)</a></li>
+                            <li><a href="#destinations"><i class="fa-solid fa-chevron-right"></i>Paris (🗼)</a></li>
+                            <li><a href="#destinations"><i class="fa-solid fa-chevron-right"></i>Switzerland (🏔)</a></li>
+                            <li><a href="#destinations"><i class="fa-solid fa-chevron-right"></i>Japan (🗾)</a></li>
+                            <li><a href="#destinations"><i class="fa-solid fa-chevron-right"></i>Dubai (🏜)</a></li>
+                            <li><a href="#destinations"><i class="fa-solid fa-chevron-right"></i>Bali (🏛)</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Newsletter Subscription -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-widget">
+                        <h4>Newsletter</h4>
+                        <p class="mb-3">Subscribe to our newsletter to receive the latest travel deals, tips, and catalogs.</p>
+                        <form class="newsletter-form">
+                            <input type="email" class="form-control" placeholder="Your email address" required>
+                            <button type="submit" class="btn btn-premium btn-orange-fill w-100">Subscribe Now</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="row footer-bottom">
+                <div class="col-md-6 text-center text-md-start mb-2 mb-md-0">
+                    <p>&copy; 2026 WanderNest Travels. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <p>Designed with <i class="fa-solid fa-heart text-danger"></i> for Premium Globetrotters.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 Bundle JS (includes Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Animate On Scroll (AOS) Library JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Custom JS Scripts -->
+    <script src="js/main.js"></script>
+
+    <!-- AOS Library Initialization -->
+    <script>
+        AOS.init({
+            offset: 120, // offset (in px) from the original trigger point
+            delay: 50, // values from 0 to 3000, with step 50ms
+            duration: 800, // values from 0 to 3000, with step 50ms
+            easing: 'ease-out-cubic', // default easing for AOS animations
+            once: true, // whether animation should happen only once - while scrolling down
+            anchorPlacement: 'top-bottom', // defines which position of the element regarding to window should trigger the animation
+        });
+    </script>
+</body>
+</html>
